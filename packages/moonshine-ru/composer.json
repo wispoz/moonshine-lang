@@ -1,0 +1,53 @@
+{
+  "name": "moonshine-lang/ru",
+  "description": "Russian localization for MoonShine",
+  "keywords": ["laravel", "ru", "localization" ,"admin", "dashboard", "moonshine"],
+  "type": "library",
+  "homepage": "https://moonshine-laravel.com",
+  "license": "MIT",
+  "support": {
+    "issues": "https://github.com/wispoz/moonshine-lang-ru/issues",
+    "source": "https://github.com/wispoz/moonshine-lang-ru"
+  },
+  "authors": [
+    {
+      "name": "Pavel Afonin",
+      "email": "wispoz@inbox.ru",
+      "homepage": "https://wispinc.ru"
+    }
+  ],
+  "require": {
+    "php": "^8.2|^8.3"
+  },
+  "require-dev": {
+  },
+  "autoload": {
+    "psr-4": {
+      "MoonShineLang\\Ru\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+
+    }
+  },
+  "conflict": {
+    "laravel/framework": "<10.48.0",
+    "moonshine/moonshine": "<3.0"
+  },
+  "scripts": {
+
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+          "MoonShineLang\\Ru\\Providers\\RuServiceProvider"
+      ]
+    }
+  },
+  "config": {
+    "allow-plugins": {
+
+    }
+  }
+}

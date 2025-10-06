@@ -1,0 +1,53 @@
+{
+  "name": "moonshine-lang/ukr",
+  "description": "Ukrainian localization for MoonShine",
+  "keywords": ["laravel", "ukr", "localization" ,"admin", "dashboard", "moonshine"],
+  "type": "library",
+  "homepage": "https://moonshine-laravel.com",
+  "license": "MIT",
+  "support": {
+    "issues": "https://github.com/wispoz/moonshine-lang-ukr/issues",
+    "source": "https://github.com/wispoz/moonshine-lang-ukr"
+  },
+  "authors": [
+    {
+      "name": "Pavel Afonin",
+      "email": "wispoz@inbox.ru",
+      "homepage": "https://wispinc.ru"
+    }
+  ],
+  "require": {
+    "php": "^8.2|^8.3"
+  },
+  "require-dev": {
+  },
+  "autoload": {
+    "psr-4": {
+      "MoonShineLang\\Ukr\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+
+    }
+  },
+  "conflict": {
+    "laravel/framework": "<10.48.0",
+    "moonshine/moonshine": "<3.0"
+  },
+  "scripts": {
+
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+          "MoonShineLang\\Ukr\\Providers\\RuServiceProvider"
+      ]
+    }
+  },
+  "config": {
+    "allow-plugins": {
+
+    }
+  }
+}
