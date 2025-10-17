@@ -25,9 +25,11 @@ final class OllamaTranslator implements Translator
 
     public function translate(string $message): string
     {
+        $source =$this->sourceLocale;
+        $target =$this->targetLocale;
         $completions = $this->ollama->completions()->create([
             'model' => 'qwen3:8b',
-            'prompt' => "translate text in '' from en to es save placeholders (words with start :),return only result string without other string thinking and other '" . $message . "'",
+            'prompt' => "translate text in '' from {$source} to {$target} save placeholders (words with start :),return only result string without other string thinking and other '{$message}'",
         ]);
         return \trim($this->removeThinkTags($completions->response));
     }

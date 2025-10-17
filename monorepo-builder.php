@@ -18,7 +18,7 @@ return static function (MBConfig $mbConfig): void {
     $mbConfig->packageDirectories([__DIR__ . '/packages']);
 
     // Package directories to skip
-    $mbConfig->packageDirectoriesExcludes([__DIR__ . '/packages/excluded-package']);
+    $mbConfig->packageDirectoriesExcludes([__DIR__ . '/packages/laravel']);
 
     // Release workers - for automated releasing
     $mbConfig->workers([

@@ -17,8 +17,6 @@ final readonly class TranslatorManager
     ) {}
 
     /**
-     * @throws ContainerExceptionInterface
-     * @throws NotFoundExceptionInterface
      */
     public function getTranslators(): array
     {
@@ -33,6 +31,10 @@ final readonly class TranslatorManager
         return $instances;
     }
 
+    /**
+     * @throws ContainerExceptionInterface
+     * @throws NotFoundExceptionInterface
+     */
     public function getTranslator(string $translatorClass): Translator
     {
         return $this->container->get($translatorClass);
